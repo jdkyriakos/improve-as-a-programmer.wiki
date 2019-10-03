@@ -406,7 +406,7 @@ The brain has pleasure centers which are triggered when you do something fun.
     -   Combat the Parkinson\'s law by creating mini-Deadlines.
     -   | Problem of mastering Tasks                                   |                                                              |
         | :----------------------------------------------------------- | :----------------------------------------------------------- |
-        | ![problemToMasterTasks.png](images/problemToMasterTasks.png) | ![problemToMasterTasks2.png](images/problemToMasterTasks2.png) |
+        | ![problemToMasterTasks.png](images/problemToMasterTasks.PNG) | ![problemToMasterTasks2.png](images/problemToMasterTasks2.PNG) |
         
      -   Try:
                   1. Break down tasks. 
@@ -418,7 +418,7 @@ The brain has pleasure centers which are triggered when you do something fun.
                                                  7. Try again. Do not give up.
                                                            8. You got this.
                                                            9. Keep in mind...
-                                                                                                         ![beginners_experts.png](images/beginners_experts.png)
+                                                                                                         ![beginners_experts.png](images/beginners_experts.PNG)
 
   - **```Be productive```**
     - If you want to be productive, throw away your mouse :-)
@@ -469,7 +469,7 @@ The brain has pleasure centers which are triggered when you do something fun.
       - Never say anything you wouldn't say face-to-face
       - Pick up the phone!
 
-    -  ![GeekProductivityChart.PNG](\images/GeekProductivityChart.PNG)
+    -  ![GeekProductivityChart.PNG](images/GeekProductivityChart.PNG)
 
 
   - **```Getting Promoted```**
@@ -779,7 +779,7 @@ You can also use some static tools to get call/caller graph to browse your appli
 
 |                                                      |                                       |                                                              |
 | :--------------------------------------------------: | :-----------------------------------: | :----------------------------------------------------------: |
-| ![refactoringBook](images/imposter-syndrome-1.jpg) | ![refactoringBook](images/flow.png) | ![OverConfidenceAndDunningKruger.PNG](images/OverConfidenceAndDunningKruger.PNG) "Over Confidence And Dunning-Kruger" |
+| ![refactoringBook](images/imposter-syndrome-1.jpg) | ![refactoringBook](images/flow.PNG) | ![OverConfidenceAndDunningKruger.PNG](images/OverConfidenceAndDunningKruger.PNG) "Over Confidence And Dunning-Kruger" |
 
 
 
