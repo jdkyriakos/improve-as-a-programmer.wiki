@@ -480,9 +480,11 @@ The brain has pleasure centers which are triggered when you do something fun.
 - Am I  learning the right things ( after all we cannot know it all and our time is finite)
 - Are you Effective, Are you efficient ?
 Remember to use the advantage of your development experience to solve the problem more efficiently. You don't have to worry about proving yourself anymore;
-  |   __Effectiveness...__    |       __Efficiency...__       |
-  | :-----------------------: | :---------------------------: |
+
+  |  __Effectiveness...__  |       __Efficiency...__      |
+  |:-----------------------:|:---------------------------:|
   | is doing the right things | is doing things the right way |
+
 
 - Know your productive hours
 It's how many of those hours you feel productive
