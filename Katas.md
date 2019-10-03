@@ -73,7 +73,7 @@
 
 
 
-[[\images\bruceLee_OnProgramming.png]]
 
- ![bruceLee_OnProgramming](\images\bruceLee_OnProgramming.png)
 
+![bruceLee_OnProgramming](images\bruceLee_OnProgramming.png)
+ ![bruceLee_OnProgramming](images/bruceLee_OnProgramming.png)
