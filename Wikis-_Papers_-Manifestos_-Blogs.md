@@ -50,14 +50,14 @@
 - [ ] [Wikipedia Programming_paradigm](https://en.wikipedia.org/wiki/Programming_paradigm)
 - [ ] [Wikipedia List_of_programming_languages_by_type](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type)
 
-
+<br>
 
 [Up to TOC](#TOC)
 
 
 
 ---
-
+<br>
 
 ## Blogs and Wikis
 
@@ -68,7 +68,7 @@
 
 [Up to TOC](#TOC)
 
-
+<br>
 
 #### Martin Fowler
 - [Martin Fowler](https://martinfowler.com/)
@@ -76,7 +76,7 @@
 
 [Up to TOC](#TOC)
 
-
+<br>
 
 #### Uncle Bob
 - [butunclebob.com](http://butunclebob.com/)
@@ -94,7 +94,7 @@
 
 [Up to TOC](#TOC)
 
-
+<br>
 
 #### Others ( Useful )
 - [www.falkhausen.de](http://www.falkhausen.de/index.html)
@@ -119,7 +119,7 @@
 [Up to TOC](#TOC)
 
 
-
+<br>
 
 #### Others
 - [Blog - Osherove](http://osherove.com/blog/)
@@ -139,6 +139,7 @@
 
 
 ---
+<br>
 
 ## IntrestingTopics
 
@@ -164,7 +165,7 @@
 
 [Up to TOC](#TOC)
 
-
+<br>
 
 #### About programming
 - [x] [Ten interesting features from various modern languages](https://medium.com/@kasperpeulen/10-features-from-various-modern-languages-that-i-would-like-to-see-in-any-programming-language-f2a4a8ee6727)
@@ -173,6 +174,8 @@
 - [x] [let's talk about Java: Test-Driven Development - you are doing it wrong!](http://letstalkaboutjava.blogspot.com/2019/01/test-driven-development-you-are-doing.html)
 
 [Up to TOC](#TOC)
+
+<br>
 
 #### Patterns Principles
 - [x] [UML Class Diagrams for Java Programmers - By Robert C. Martin](http://www.informit.com/articles/article.aspx?p=336264)
@@ -190,6 +193,7 @@
 
 
 ---
+<br>
 
 ## Coding Katas Sites
 
@@ -205,6 +209,7 @@
 
 
 ---
+<br>
 
 
 ## Comics
