@@ -64,7 +64,7 @@
 
 ## Universe of Computer Science  
 
-![mapOfComputerScienceSmall.PNG](images\mapOfComputerScienceSmall.PNG)
+![mapOfComputerScienceSmall.PNG](images/mapOfComputerScienceSmall.PNG)
 
 
 
