@@ -319,7 +319,7 @@ mdl -> right
   - Knowledge sharing
   - Cultivate a growing mindset
 - Death by thousands **cognitive micro-leaks** ( to others / to tools / to processes / to solutions ).
-  - ![deathByleaks.png](images/deathByleaks.png)
+  - ![deathByleaks.png](images/deathByleaks.PNG)
   - You've been mistaken for a Humanoid (with consistently available cognitive resources) we are only Human.
     There are 3 categories of developers: Humanoids /Human/Unicorn.
   - Strive to be lazy
