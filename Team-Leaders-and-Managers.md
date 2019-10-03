@@ -1,4 +1,5 @@
-# 3. Team Leaders and Managers
+
+
 ( *\-If you pair a junior developer with an expert....someone is going to die.-* )
 
 
@@ -360,24 +361,21 @@ Invest on *improving your hiring process:*
 
 
 
-![agileWorkflow.png](images/agileWorkflow.png)
+![agileWorkflow.png](images/agileWorkflow.PNG)
 
 [Up to TOC](#TOC)
 
 <!---  ===============================================================================================  --->
 
-<br><br>
-
----
+<br>
 
 ---
 
 <br>
 
-
 ### As a Team Leader
 
-<br><br>
+<br>
 
 
 ( *\-it's fine to admit not knowing something, but never ever as an excuse. "I don't know," should burst  joyfully from your lips, followed by "but i will find out"!!!-*  )
@@ -388,12 +386,13 @@ Invest on *improving your hiring process:*
 
 <br>
 
-> **``!!!``** -------------------------------------------------------------------------------------------------------------------------------
+> **``!!!``** ---------------------------------------------------------------------------------------------
 > - **Tech leading is a form of management - The good kind**
 > - The tech lead is the **owner of the technological vision** for a project, and the **technical leader** of the project team.
 >  - Team > Self  .  **Individuals specialise - Teams generalise**
 >
-> **``!!!``** -------------------------------------------------------------------------------------------------------------------------------
+> **``!!!``** ---------------------------------------------------------------------------------------------
+
 
 
 <br>
@@ -752,7 +751,7 @@ Involvement, contribution, and finding a purpose make us more happy in the long 
 
 |                                                              |                                                        |                                                |
 | :----------------------------------------------------------: | :----------------------------------------------------: | :--------------------------------------------: |
-| ![timeCostDecisionMaking](images/timeCostDecisionMaking.PNG) | ![qualityOfEstimates](images/qualityOfEstimates.PNG) | ![wtfCodeReviews](images/wtfCodeReviews.PNG) |
+| ![timeCostDecisionMaking](images/timeCostDecisionMaking.PNG) | ![qualityOfEstimates](images/qualityOfEstimates.PNG) | ![wtfCodeReviews](images/wtfCodeReviews.png) |
 |    ![disfunctionOfTeams](images/disfunctionOfTeams.PNG)    |                                                        |                                                |
 
 
