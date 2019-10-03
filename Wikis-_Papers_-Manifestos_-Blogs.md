@@ -1,5 +1,3 @@
-# Wikis _ Papers _ Manifestos _ Books _ Blogs 
-
 
 
 ### TOC
@@ -20,6 +18,8 @@
     
 
 ---
+<br>
+
 
 ## Papers - Manifestos
 
