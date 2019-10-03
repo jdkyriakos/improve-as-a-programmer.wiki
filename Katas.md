@@ -1,13 +1,16 @@
 
+<br>
+
 > `All code should emphasize "what" it does over "how", including test code.`
 >
 > **```You don’t own it if you can’t find it```**
 >
 > **```We cannot know it all```**
 
-
+<br>
 
 # Coding Katas
+
 - **"Functions should do something, or answer something, but not both."  -  Robert C. Martin**
 - **"Code without tests is broken by design" - Jacob Kaplan-Moss**
 - "Every time you write a comment, you should grimace and feel the failure of your ability of expression."   -  Robert C. Martin
@@ -17,9 +20,10 @@
 - In Ruby, everything is an object, In Clojure, everything is a list, In Javascript, everything is a terrible mistake.
 
 
-
+<br><br>
 
 # Programmers Life Katas
+
 - You haven't mastered a tool until you understand when it should not be used.
 - There come a time when you understand you can't understand everything about computers.
 - "A code smell is a surface indication that usually corresponds to a deeper problem in the system." - Martin Fowler
@@ -70,6 +74,6 @@
 - Software development is a learning process, working code is a "Side Effect"
 - It will be a long time before i trust software to drive car i am in. Because i ... Know - Robert C. Martin 
 
-
+<br>
 
 ![bruceLee_OnProgramming](images/bruceLee_OnProgramming.png)
