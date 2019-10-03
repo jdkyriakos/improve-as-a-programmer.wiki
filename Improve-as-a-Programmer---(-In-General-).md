@@ -868,11 +868,12 @@ You can also use some static tools to get call/caller graph to browse your appli
 
 
 
-Design Stamina Hypothesis
-![designStaminaHypothesis.PNG](images/designStaminaHypothesis.PNG)
+|Design Stamina Hypothesis | code Of Conduct |
+|:------:|:------:|
+|![designStaminaHypothesis.PNG](images/designStaminaHypothesis.PNG)| ![codeOfConduct.PNG](images/codeOfConduct.PNG) |
 
 
-![codeOfConduct.PNG](images/codeOfConduct.PNG)
+
 
 <br>
 
@@ -890,7 +891,10 @@ Design Stamina Hypothesis
 
 <br/>
 
-![urgentVsImportance1.PNG](images/urgentVsImportance1.PNG) ![urgentVsImportance2.PNG](images/urgentVsImportance2.PNG)
+| | |
+|:-----:|:-----:|
+|![urgentVsImportance1.PNG](images/urgentVsImportance1.PNG)| ![urgentVsImportance2.PNG](images/urgentVsImportance2.PNG)|
+
 
 ![howWeDevelop.PNG](images/howWeDevelop.PNG)
 
