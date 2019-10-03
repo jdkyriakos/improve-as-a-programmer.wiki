@@ -613,7 +613,7 @@ The only thing worse than generalizing from one example is generalizing from no 
 - LEADERS are READERS: Resources for all of us
 - Not all Readers are Leaders but all Leaders are Reader - Harry S.Truman
 - A leader is one who knows the way, goes the way, and shows the way. - John C.Maxwell
-![leadershipPic.png](images/leadershipPic.png)
+![leadershipPic.png](images/leadershipPic.PNG)
 
 - Experience the same pain as everybody else on the team.
 - Teach, don't dictate
