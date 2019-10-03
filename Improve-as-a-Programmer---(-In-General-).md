@@ -1,7 +1,10 @@
-# 2. Improve as a Programmer - ( In General )
+<br>
+
 ( *\- Don’t worry about the “implementation”, only about the “abstraction” - Focus on the **"what"** not the **“how”** -*  )
+
 (  \- **Software** is our **Craft**. \- )
 
+<br>
 
 
 ## TOC
@@ -29,7 +32,7 @@
 - [Legacy system](#Legacy-system)
 
 
-
+<br>
 
 
 ## Intro
@@ -55,7 +58,7 @@
 ![MindMapWeb.png](images/MindMapWeb.png)
 
 
-<br>
+<br><br>
 
 
 
@@ -207,13 +210,13 @@ The best way to learn how to code is to code !!!
 [Up to TOC](#TOC)
 
 
-
+<br>
 
 
 
 ## Self Improvement
 
-
+<br>
 
 ### Attitude and Skills
 ( \- *That hardly ever happens* is another way of saying *It happens.*  \- )
@@ -277,39 +280,10 @@ The best way to learn how to code is to code !!!
 [Up to TOC](#TOC)
 
 
-
+<br>
 
 
 ### MindSet
-
-
-
-@startuml
-package "Coding workflow process" {
-  [Write]
-  () "Compile" as cmpl
-  [Execute]
-}
-
-Write -> cmpl 
-cmpl -> Execute 
-Execute ..> Write : **Cry**
-
-@enduml
-
-
-@startuml
-package "Growth Spectrum" {
-[I cannot get Better] as left
-  actor "**I know i can Improve**" as mdl
-  [I am never good enough] as right
-}
-
-left  <- mdl 
-mdl -> right 
-
-@enduml
-
 
 ***```To Yourself```***
 - Don't have **Rookie mindSet**
@@ -374,7 +348,7 @@ The brain has pleasure centers which are triggered when you do something fun.
 
 
 
-
+<br><br>
 
 
 ### Strategies and Workflows
@@ -494,7 +468,7 @@ The brain has pleasure centers which are triggered when you do something fun.
 
 
 
-
+<br><br><br>
 
 
 ## Question Yourself
@@ -549,10 +523,12 @@ It's how many of those hours you feel productive
 
 
 ---
-
+<br><br>
 
 
 ## Practice, Practice, Practice and Professionalism
+
+<br>
 
 ### Practice
 
@@ -614,7 +590,7 @@ The problems we have today were not there 20 years ago, nor will be problems we 
 
 
 
-<br>
+<br><br>
 
 ### Agile and Software Craftsmanship movement
 
@@ -649,7 +625,7 @@ The argument has been made that the technical issues are the simple part. That t
 
 
 
-
+<br><br>
 
 
 
@@ -672,7 +648,7 @@ The argument has been made that the technical issues are the simple part. That t
 [Up to TOC](#TOC)
 
 
-<br>
+<br><br>
 
 ### Productive with new Project,Codebase
 
@@ -692,6 +668,8 @@ You can also use some static tools to get call/caller graph to browse your appli
 
 
 [Up to TOC](#TOC)
+
+<br><br>
 
 ### Technology Stack
 
@@ -874,6 +852,8 @@ You can also use some static tools to get call/caller graph to browse your appli
 
 [Up to TOC](#TOC)
 
+<br><br>
+
 
 |                    4 stages of Competence                    |                          Shu Ha Ri                           |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
@@ -943,7 +923,11 @@ Design Stamina Hypothesis
 
 ---
 
+<br><br>
+
 ## Legacy system
+<br>
+
 > **Legacy system** complexity is always underestimated because of success bias.
 
 
