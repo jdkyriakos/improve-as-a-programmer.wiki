@@ -1,4 +1,5 @@
 <br>
+
 (  \- **Software** is our **Craft**. \- )
 
 ( *\- Don’t worry about the “implementation”, only about the “abstraction” - Focus on the **"what"** not the **“how”** -*  )
