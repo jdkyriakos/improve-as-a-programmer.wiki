@@ -64,7 +64,9 @@
 
 ## Universe of Computer Science  
 
-<img src="\images/mapOfComputerScience.PNG" alt="mapOfComputerScience" width="400px"  align="middle" />
+![mapOfComputerScienceSmall.PNG](images\mapOfComputerScienceSmall.PNG)
+
+
 
 [See fullSize](images/mapOfComputerScience.PNG) | [(Go to YouTube Video)](https://www.youtube.com/watch?v=SzJ46YA_RaA&t=579s)
 
