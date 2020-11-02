@@ -1,6 +1,6 @@
 
 
-( *\-If you pair a junior developer with an expert....someone is going to die.-* )
+
 
 
 <br><br>
